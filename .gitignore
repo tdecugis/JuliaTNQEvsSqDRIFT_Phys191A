@@ -1,0 +1,18 @@
+configs/old/
+configs/pyscf_configs/old/
+configs/xyz_files/old/
+datasets/orbs/
+datasets/pyscf_data/old/
+datasets/temp/
+datasets/tnqe_data/old/
+notebooks/old/
+plots/old/
+scripts/old/
+subroutines/old/
+
+# local clutter and run logs
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+logs/
+run_*.out
