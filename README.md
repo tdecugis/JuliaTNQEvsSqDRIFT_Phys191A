@@ -2,6 +2,7 @@
 
 We compare the methods of TNQE and SqDRIFT for four molecules.
 None of the simulation code used to implement TNQE or SqDRIFT are our own, but we ran tests varying several parameters in both methods for H6, H2O, H8, and N2.
+We developed a comparison pipeline and made slight modifications to the TNQE code.
 
 
 The original fork is the TNQE code from https://github.com/oskar-leimkuhler/TNQE-Julia/tree/main, from the method:
@@ -21,10 +22,32 @@ Then you can run the calculations in "notebooks/demo_tnqe.ipynb".
 
 ## Dependencies
 
-Python: `pyscf, numpy, h5py, configparser`
+### Julia (TNQE)
 
-Julia: `ITensors, LinearAlgebra, SparseArrays, HDF5, Random, Plots, GraphRecipes, Optim, BlackBoxOptim, NLOpt, Combinatorics, Parameters, PyCall`
+Julia **1.10.x** is required: the package versions are pinned in `Project.toml` / `Manifest.toml`, which were
+resolved with Julia 1.10 (newer Julia versions fail to resolve this manifest). Install everything with:
 
+```bash
+julia --project=. -e 'using Pkg; Pkg.instantiate(); Pkg.precompile()'
+```
+
+| Package | Version | Used for |
+|---|---|---|
+| ITensors | 0.3.68 | MPS/MPO tensor networks, DMRG (the TNQE core) |
+| HDF5 | 0.17 | reading the PySCF datasets, writing results |
+| Optim, BlackBoxOptim, NLopt | 2.3, 0.6, 1.2 | Givens-angle and other optimisations |
+| Combinatorics, Parameters, ConfParser | 1.1, 0.13, 0.1 | utilities, parameter structs, reading config files |
+| Plots, GraphRecipes | 1.41, 0.5 | plotting in the notebooks |
+| PyCall | 1.97 | calling PySCF from the notebooks |
+| LinearAlgebra, SparseArrays, Random, Dates | standard library | |
+
+### Python (SqDRIFT, HCI, datasets, figures)
+
+Python 3 with:
+
+```bash
+pip install numpy scipy h5py matplotlib pyscf ffsim qiskit-fermions
+```
 ## License
 This project is licensed under the MIT License - see the LICENSE file for details.
 
