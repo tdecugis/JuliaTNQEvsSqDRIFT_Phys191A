@@ -10,7 +10,7 @@ The original fork is the TNQE code from https://github.com/oskar-leimkuhler/TNQE
 
 The IBM code is done using https://github.com/Qiskit/qiskit-fermions, from:
 
-> S. Piccinelli, A. Baiardi, S. Barison, M. Rossmannek, A. Carrera Vazquez, F. Tacchino, S. Mensa, E. Altamura, A. Alavi, M. Motta, J. Robledo-Moreno, W. Kirby, K. Sharma, A. Mezzacapo, and I. Tavernelli, "Quantum chemistry with provable convergence via randomized sample-based Krylov quantum diagonalization," arXiv:2508.02578 [quant-ph] (2025).
+**Citation**: S. Piccinelli, A. Baiardi, S. Barison, M. Rossmannek, A. Carrera Vazquez, F. Tacchino, S. Mensa, E. Altamura, A. Alavi, M. Motta, J. Robledo-Moreno, W. Kirby, K. Sharma, A. Mezzacapo, and I. Tavernelli, "Quantum chemistry with provable convergence via randomized sample-based Krylov quantum diagonalization," arXiv:2508.02578 [quant-ph] (2025).
 
 
 ## Installation
